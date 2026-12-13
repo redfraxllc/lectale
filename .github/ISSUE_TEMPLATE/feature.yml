@@ -1,7 +1,13 @@
 name: Suggest a feature
 description: Describe a reading or library task that could be easier
 title: "[Feature] "
+labels: ["enhancement"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in any language. [Check current suggestions](https://github.com/redfraxllc/lectale/issues) before opening a new one.
+        Everything here is public. Describe the task without sharing books, private notes or account details.
   - type: textarea
     id: need
     attributes:

@@ -1,0 +1,37 @@
+name: Improve a translation
+description: Suggest wording for the guides, website or app in your language
+title: "[Translation] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in your own language. Quote only the public wording that needs a change.
+        Please leave out book passages, account information and private screenshots.
+  - type: input
+    id: language
+    attributes:
+      label: Language and region
+      placeholder: Português (Brasil)
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Page link or screen name
+      placeholder: https://lectale.com/pt-br/download/
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current wording
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording
+      description: If it helps, explain how readers in your region would say it.
+    validations:
+      required: true

@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Account or payment support
-    url: https://lectale.com/support/
+    url: https://lectale.com/support/#contact
     about: Get private help with your account or subscription.
+  - name: Report a security issue privately
+    url: https://lectale.com/support/#security
+    about: Find the private reporting address for security concerns.
+  - name: Lectale guides in your language
+    url: https://github.com/redfraxllc/lectale#readme
+    about: Pick a language for reading guides, installation help and support.

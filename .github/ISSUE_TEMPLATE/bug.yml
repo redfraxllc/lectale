@@ -1,22 +1,28 @@
 name: Report a bug
-description: Help reproduce a problem in Lectale
+description: Report a reading, import, audio or installation problem in your language
 title: "[Bug] "
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: This report is public. Omit private files, book text, account details and keys.
+      value: |
+        Write in any language. Check [existing reports](https://github.com/redfraxllc/lectale/issues) first.
+        This report is public. Leave out books, private notes, personal data and payment details.
+        Use [private support](https://lectale.com/support/#contact) for account questions and
+        [report security issues privately](https://lectale.com/support/#security).
   - type: input
     id: version
     attributes:
       label: Lectale version, platform and install source
-      placeholder: Android 15, GitHub APK, version number
+      description: Include your OS version and where you obtained Lectale. For install problems, say which installer you chose.
+      placeholder: Windows 11, lectale.com, EXE, version number
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
       label: Steps to reproduce
-      description: Include the file format and the app that opened or shared the file, if relevant.
+      description: Include the file format, approximate size and which app opened or shared it. Does a copy saved locally behave the same way?
     validations:
       required: true
   - type: textarea
