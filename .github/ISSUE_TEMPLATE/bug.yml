@@ -1,0 +1,27 @@
+name: Report a bug
+description: Help reproduce a problem in Lectale
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Omit private files, book text, account details and keys.
+  - type: input
+    id: version
+    attributes:
+      label: Lectale version, platform and install source
+      placeholder: Android 15, GitHub APK, version number
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the file format and the app that opened or shared the file, if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true

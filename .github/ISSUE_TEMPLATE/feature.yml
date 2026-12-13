@@ -1,0 +1,17 @@
+name: Suggest a feature
+description: Describe a reading or library task that could be easier
+title: "[Feature] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Include your platform and file format when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you like Lectale to help?
+    validations:
+      required: true
